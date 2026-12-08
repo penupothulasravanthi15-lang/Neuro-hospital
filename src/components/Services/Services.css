@@ -1,0 +1,843 @@
+
+/* =========================================
+   AYUV HOSPITAL SERVICES PAGE
+========================================= */
+
+.services-page {
+  width: 100%;
+  overflow: clip;
+  background: #f5faff;
+  color: #173650;
+}
+
+.services-page *,
+.services-page *::before,
+.services-page *::after {
+  box-sizing: border-box;
+}
+
+.services-page img {
+  max-width: 100%;
+}
+
+/* =========================================
+   HERO BANNER
+========================================= */
+
+.services-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 510px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #e4f4ff;
+}
+
+.services-hero-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.services-hero-overlay {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 510px;
+  padding: 60px 7%;
+  background: linear-gradient(
+    90deg,
+    rgba(246, 251, 255, 0.98) 0%,
+    rgba(242, 249, 255, 0.94) 43%,
+    rgba(232, 245, 255, 0.45) 72%,
+    rgba(232, 245, 255, 0.08) 100%
+  );
+}
+
+.services-hero-content {
+  width: 100%;
+  max-width: 650px;
+  animation: servicesFadeUp 0.8s ease both;
+}
+
+.services-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #087bc1;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.7;
+  letter-spacing: 1.5px;
+}
+
+.services-hero-label {
+  display: block;
+  margin-bottom: 15px;
+  color: #607b90;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.services-hero-content h1 {
+  margin: 0;
+  color: #123653;
+  font-size: clamp(35px, 4.5vw, 58px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.services-hero-content h1 strong {
+  display: block;
+  margin-top: 5px;
+  color: #087bc1;
+}
+
+.services-hero-content > p {
+  max-width: 510px;
+  margin: 22px 0 27px;
+  color: #526d82;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.services-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.services-primary-btn,
+.services-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.services-primary-btn {
+  color: #fff;
+  background: #087bc1;
+  box-shadow: 0 8px 20px rgba(8, 123, 193, 0.2);
+}
+
+.services-primary-btn:hover {
+  color: #fff;
+  background: #075c96;
+  transform: translateY(-3px);
+}
+
+.services-primary-btn span,
+.services-outline-btn span {
+  font-size: 18px;
+}
+
+.services-outline-btn {
+  border: 1px solid #b9dced;
+  color: #0871ad;
+  background: #fff;
+}
+
+.services-outline-btn:hover {
+  background: #e7f5ff;
+  transform: translateY(-3px);
+}
+
+.services-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  color: #526d82;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.services-hero-note span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  color: #087bc1;
+  background: #dff3ff;
+}
+
+/* =========================================
+   SERVICES INTRODUCTION
+========================================= */
+
+.services-section {
+  padding: 82px 28px 85px;
+}
+
+.services-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.services-heading {
+  max-width: 740px;
+  margin: 0 auto 46px;
+  text-align: center;
+}
+
+.services-heading > span {
+  color: #087bc1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.services-heading h2 {
+  margin: 14px 0;
+  color: #173650;
+  font-size: clamp(29px, 3.5vw, 42px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.services-heading h2 strong {
+  color: #087bc1;
+}
+
+.services-heading > p {
+  max-width: 630px;
+  margin: 0 auto;
+  color: #71869a;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SERVICE CARDS
+========================================= */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e2edf5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(25, 70, 100, 0.05);
+  animation: servicesFadeUp 0.6s ease both;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: #c6e6f7;
+  box-shadow: 0 16px 35px rgba(25, 70, 100, 0.11);
+}
+
+.service-image-wrap {
+  position: relative;
+  height: 180px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #d9f0ff, #f0f9ff);
+}
+
+.service-image-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image-wrap img {
+  transform: scale(1.06);
+}
+
+.service-number {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  color: #075c96;
+  background: rgba(255, 255, 255, 0.94);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.service-icon {
+  position: absolute;
+  bottom: 12px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 3px solid #fff;
+  border-radius: 14px;
+  background: #e9f7ff;
+  font-size: 21px;
+  box-shadow: 0 4px 12px rgba(10, 75, 110, 0.08);
+}
+
+.service-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px 18px 20px;
+}
+
+.service-content h3 {
+  margin: 0 0 11px;
+  color: #173650;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.service-content p {
+  flex: 1;
+  margin: 0;
+  color: #71869a;
+  font-size: 12.5px;
+  line-height: 1.85;
+}
+
+.service-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  margin-top: 19px;
+  padding-top: 14px;
+  border-top: 1px solid #edf3f8;
+  color: #087bc1;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.service-link span {
+  font-size: 19px;
+  transition: transform 0.25s ease;
+}
+
+.service-link:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   CONTACT BANNER
+========================================= */
+
+.services-cta {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 60px;
+  padding: 32px;
+  border: 1px solid #d9eaf5;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #e6f5ff, #fff 80%);
+}
+
+.services-cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  border-radius: 17px;
+  color: #087bc1;
+  background: #d5efff;
+  font-size: 28px;
+}
+
+.services-cta-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.services-cta-content > span {
+  color: #087bc1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.services-cta h2 {
+  margin: 9px 0 8px;
+  color: #173650;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.services-cta p {
+  margin: 0;
+  color: #71869a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.services-cta-actions {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+.services-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 19px;
+  border-radius: 8px;
+  color: #fff;
+  background: #087bc1;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.services-cta-button:hover {
+  color: #fff;
+  background: #075c96;
+  transform: translateY(-2px);
+}
+
+.services-cta-button span {
+  font-size: 18px;
+}
+
+.services-doctors-link {
+  color: #0871ad;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.services-doctors-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes servicesFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .services-hero,
+  .services-hero-overlay {
+    min-height: 460px;
+  }
+
+  .services-hero-overlay {
+    padding: 50px 5%;
+  }
+
+  .service-image-wrap {
+    height: 205px;
+  }
+
+  .service-content {
+    padding: 24px 20px 20px;
+  }
+
+  .service-content h3 {
+    font-size: 17px;
+  }
+
+  .service-content p {
+    font-size: 13px;
+  }
+
+  .services-cta {
+    flex-wrap: wrap;
+  }
+
+  .services-cta-content {
+    flex-basis: 60%;
+  }
+
+  .services-cta-actions {
+    margin-left: 80px;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .services-hero {
+    min-height: 0;
+  }
+
+  .services-hero-image {
+    object-position: 62% center;
+  }
+
+  .services-hero-overlay {
+    min-height: 0;
+    padding: 42px 20px;
+    background: linear-gradient(
+      90deg,
+      rgba(246, 251, 255, 0.98),
+      rgba(240, 249, 255, 0.9)
+    );
+  }
+
+  .services-hero-content {
+    max-width: 100%;
+  }
+
+  .services-eyebrow {
+    margin-bottom: 16px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .services-hero-label {
+    font-size: 9px;
+    line-height: 1.7;
+    letter-spacing: 0.7px;
+  }
+
+  .services-hero-content h1 {
+    font-size: clamp(31px, 8vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+  }
+
+  .services-hero-content > p {
+    margin: 17px 0 22px;
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .services-hero-buttons {
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .services-primary-btn,
+  .services-outline-btn {
+    width: 100%;
+    min-height: 48px;
+    padding: 13px 15px;
+    font-size: 13px;
+  }
+
+  .services-hero-note {
+    align-items: flex-start;
+    margin-top: 18px;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .services-section {
+    padding: 52px 15px 55px;
+  }
+
+  .services-heading {
+    margin-bottom: 29px;
+  }
+
+  .services-heading > span {
+    font-size: 10px;
+    letter-spacing: 1.7px;
+  }
+
+  .services-heading h2 {
+    margin: 12px 0;
+    font-size: 27px;
+    line-height: 1.35;
+  }
+
+  .services-heading > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .service-card {
+    width: 100%;
+    min-width: 0;
+    border-radius: 15px;
+  }
+
+  .service-image-wrap {
+    height: 215px;
+  }
+
+  .service-content {
+    padding: 24px 19px 18px;
+  }
+
+  .service-content h3 {
+    margin-bottom: 9px;
+    font-size: 18px;
+  }
+
+  .service-content p {
+    flex: initial;
+    min-height: 0;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .service-link {
+    margin-top: 17px;
+    padding-top: 14px;
+  }
+
+  .services-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin-top: 34px;
+    padding: 22px 18px;
+    border-radius: 15px;
+  }
+
+  .services-cta-icon {
+    flex-basis: 50px;
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    font-size: 25px;
+  }
+
+  .services-cta-content {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .services-cta h2 {
+    margin: 9px 0;
+    font-size: 21px;
+  }
+
+  .services-cta p {
+    font-size: 13px;
+  }
+
+  .services-cta-actions {
+    align-items: stretch;
+    width: 100%;
+    margin-left: 0;
+    gap: 14px;
+  }
+
+  .services-cta-button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .services-doctors-link {
+    padding: 5px;
+    text-align: center;
+  }
+}
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+  .services-hero-overlay {
+    padding: 35px 16px;
+  }
+
+  .services-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .services-section {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .service-image-wrap {
+    height: 190px;
+  }
+
+  .service-content {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .services-cta {
+    padding: 19px 15px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .services-page *,
+  .services-page *::before,
+  .services-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-hero {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .services-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+/* =====================================
+   SERVICES HERO - EV STYLE MOBILE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+  .services-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-height: auto;
+    padding: 0;
+    background: #ffffff;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .services-hero-image {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .services-hero-overlay {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    min-height: auto;
+    padding: 30px 20px 35px;
+    background: #ffffff;
+  }
+
+  .services-hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .services-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    margin-bottom: 12px;
+  }
+
+  .services-hero-label {
+    font-size: 9px;
+  }
+
+  .services-hero-content h1 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .services-hero-content > p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 22px;
+  }
+
+  .services-hero-buttons {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .services-primary-btn,
+  .services-outline-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+}

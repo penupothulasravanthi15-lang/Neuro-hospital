@@ -1,0 +1,507 @@
+.neurology-page {
+    width: 100%;
+  }
+  
+  /* HEADER */
+  
+  .neurology-header {
+    width: 100%;
+    min-height: 410px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    text-align: center;
+  
+    padding: 80px 30px;
+  
+    background:
+      linear-gradient(
+        135deg,
+        #eaf7ff 0%,
+        #ffffff 55%,
+        #eef8ff 100%
+      );
+  }
+  
+  .neurology-header-content {
+    max-width: 850px;
+  }
+  
+  .neurology-header-content > span {
+    display: inline-block;
+  
+    color: #0b76c5;
+  
+    font-size: 13px;
+    font-weight: 700;
+  
+    letter-spacing: 2px;
+  
+    margin-bottom: 15px;
+  }
+  
+  .neurology-header-content h1 {
+    margin: 0;
+  
+    color: #12344d;
+  
+    font-size: 50px;
+  
+    line-height: 1.2;
+  }
+  
+  .neurology-header-content h1 strong {
+    color: #0b76c5;
+  }
+  
+  .neurology-header-content p {
+    max-width: 680px;
+  
+    margin: 20px auto 0;
+  
+    color: #71869a;
+  
+    font-size: 17px;
+  
+    line-height: 1.7;
+  }
+  
+  /* INTRO */
+  
+  .neurology-intro {
+    width: 100%;
+  
+    padding: 100px 30px;
+  
+    background-color: #ffffff;
+  }
+  
+  .neurology-intro-container {
+    width: 100%;
+    max-width: 1200px;
+  
+    margin: 0 auto;
+  
+    display: grid;
+  
+    grid-template-columns: 1fr 1fr;
+  
+    gap: 75px;
+  
+    align-items: center;
+  }
+  
+  .neurology-intro-image {
+    width: 100%;
+    height: 500px;
+  
+    overflow: hidden;
+  
+    border-radius: 18px;
+  
+    box-shadow:
+      0 20px 45px rgba(20, 80, 110, 0.15);
+  }
+  
+  .neurology-intro-image img {
+    width: 100%;
+    height: 100%;
+  
+    object-fit: cover;
+  }
+  
+  .neurology-intro-content {
+    max-width: 600px;
+  }
+  
+  .neurology-intro-content > span {
+    display: inline-block;
+  
+    color: #0b76c5;
+  
+    font-size: 13px;
+    font-weight: 700;
+  
+    letter-spacing: 2px;
+  
+    margin-bottom: 14px;
+  }
+  
+  .neurology-intro-content h2 {
+    margin: 0;
+  
+    color: #12344d;
+  
+    font-size: 40px;
+  
+    line-height: 1.25;
+  }
+  
+  .neurology-intro-content h2 strong {
+    color: #0b76c5;
+  }
+  
+  .neurology-intro-content > p {
+    margin-top: 20px;
+  
+    color: #71869a;
+  
+    font-size: 16px;
+  
+    line-height: 1.75;
+  }
+  
+  /* POINTS */
+  
+  .neurology-points {
+    display: grid;
+  
+    grid-template-columns: 1fr 1fr;
+  
+    gap: 16px;
+  
+    margin-top: 28px;
+  }
+  
+  .neurology-points div {
+    display: flex;
+  
+    align-items: center;
+  
+    gap: 10px;
+  }
+  
+  .neurology-points span {
+    width: 24px;
+    height: 24px;
+  
+    display: flex;
+  
+    align-items: center;
+    justify-content: center;
+  
+    background-color: #dff2ff;
+  
+    color: #0b76c5;
+  
+    border-radius: 50%;
+  
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  .neurology-points p {
+    margin: 0;
+  
+    color: #405b70;
+  
+    font-size: 14px;
+  }
+  
+  /* CONDITIONS */
+  
+  .conditions-section {
+    width: 100%;
+  
+    padding: 100px 30px;
+  
+    background-color: #f5fbff;
+  }
+  
+  .conditions-container {
+    width: 100%;
+    max-width: 1200px;
+  
+    margin: 0 auto;
+  }
+  
+  .conditions-heading {
+    max-width: 750px;
+  
+    margin: 0 auto 55px;
+  
+    text-align: center;
+  }
+  
+  .conditions-heading > span {
+    display: inline-block;
+  
+    color: #0b76c5;
+  
+    font-size: 13px;
+    font-weight: 700;
+  
+    letter-spacing: 2px;
+  
+    margin-bottom: 14px;
+  }
+  
+  .conditions-heading h2 {
+    margin: 0;
+  
+    color: #12344d;
+  
+    font-size: 40px;
+  
+    line-height: 1.25;
+  }
+  
+  .conditions-heading h2 strong {
+    color: #0b76c5;
+  }
+  
+  .conditions-heading p {
+    margin-top: 18px;
+  
+    color: #71869a;
+  
+    font-size: 16px;
+  
+    line-height: 1.7;
+  }
+  
+  /* CARDS */
+  
+  .conditions-grid {
+    display: grid;
+  
+    grid-template-columns: repeat(3, 1fr);
+  
+    gap: 23px;
+  }
+  
+  .condition-card {
+    padding: 30px 25px;
+  
+    background-color: #ffffff;
+  
+    border: 1px solid #e2edf4;
+  
+    border-radius: 14px;
+  
+    transition: 0.3s;
+  }
+  
+  .condition-card:hover {
+    transform: translateY(-7px);
+  
+    border-color: #b9def5;
+  
+    box-shadow:
+      0 15px 35px rgba(20, 80, 110, 0.1);
+  }
+  
+  .condition-icon {
+    width: 60px;
+    height: 60px;
+  
+    display: flex;
+  
+    align-items: center;
+    justify-content: center;
+  
+    background-color: #eaf6ff;
+  
+    border-radius: 12px;
+  
+    font-size: 28px;
+  
+    margin-bottom: 20px;
+  }
+  
+  .condition-card h3 {
+    margin: 0;
+  
+    color: #12344d;
+  
+    font-size: 19px;
+  }
+  
+  .condition-card p {
+    margin-top: 12px;
+  
+    color: #71869a;
+  
+    font-size: 14px;
+  
+    line-height: 1.7;
+  }
+  
+  .condition-card a {
+    display: inline-block;
+  
+    margin-top: 18px;
+  
+    color: #0b76c5;
+  
+    text-decoration: none;
+  
+    font-size: 13px;
+    font-weight: 700;
+  }
+  
+  .condition-card a:hover {
+    color: #095f9f;
+  }
+  
+  /* CTA */
+  
+  .neurology-cta {
+    width: 100%;
+  
+    padding: 90px 30px;
+  
+    background-color: #0d2f49;
+  
+    text-align: center;
+  }
+  
+  .neurology-cta-content {
+    max-width: 750px;
+  
+    margin: 0 auto;
+  }
+  
+  .neurology-cta-content > span {
+    display: inline-block;
+  
+    color: #8ed0f5;
+  
+    font-size: 13px;
+    font-weight: 700;
+  
+    letter-spacing: 2px;
+  }
+  
+  .neurology-cta-content h2 {
+    margin: 15px 0 0;
+  
+    color: white;
+  
+    font-size: 40px;
+  
+    line-height: 1.25;
+  }
+  
+  .neurology-cta-content h2 strong {
+    color: #55b8ed;
+  }
+  
+  .neurology-cta-content p {
+    margin-top: 18px;
+  
+    color: #b6cfdf;
+  
+    font-size: 16px;
+  
+    line-height: 1.7;
+  }
+  
+  .neurology-cta-content a {
+    display: inline-block;
+  
+    margin-top: 28px;
+  
+    padding: 14px 25px;
+  
+    background-color: #0b76c5;
+  
+    color: white;
+  
+    text-decoration: none;
+  
+    border-radius: 7px;
+  
+    font-size: 14px;
+    font-weight: 600;
+  
+    transition: 0.3s;
+  }
+  
+  .neurology-cta-content a:hover {
+    background-color: #168bd8;
+  
+    transform: translateY(-2px);
+  }
+  
+  /* TABLET */
+  
+  @media (max-width: 900px) {
+    .neurology-intro-container {
+      grid-template-columns: 1fr;
+  
+      gap: 50px;
+    }
+  
+    .neurology-intro-image {
+      max-width: 650px;
+  
+      margin: 0 auto;
+    }
+  
+    .neurology-intro-content {
+      max-width: 700px;
+  
+      margin: 0 auto;
+    }
+  
+    .conditions-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  /* MOBILE */
+  
+  @media (max-width: 600px) {
+    .neurology-header {
+      min-height: 330px;
+  
+      padding: 60px 20px;
+    }
+  
+    .neurology-header-content h1 {
+      font-size: 36px;
+    }
+  
+    .neurology-header-content p {
+      font-size: 15px;
+    }
+  
+    .neurology-intro {
+      padding: 70px 20px;
+    }
+  
+    .neurology-intro-image {
+      height: 350px;
+    }
+  
+    .neurology-intro-content h2 {
+      font-size: 31px;
+    }
+  
+    .neurology-points {
+      grid-template-columns: 1fr;
+    }
+  
+    .conditions-section {
+      padding: 70px 20px;
+    }
+  
+    .conditions-heading h2 {
+      font-size: 31px;
+    }
+  
+    .conditions-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .neurology-cta {
+      padding: 70px 20px;
+    }
+  
+    .neurology-cta-content h2 {
+      font-size: 31px;
+    }
+  }

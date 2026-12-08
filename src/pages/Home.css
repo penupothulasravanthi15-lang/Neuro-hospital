@@ -1,0 +1,1599 @@
+/* =====================================================
+   AYUV NEURO & MULTI SPECIALITY HOSPITAL
+   COMPLETE HOME PAGE STYLES
+===================================================== */
+
+.home-page,
+.home-page * {
+  box-sizing: border-box;
+}
+
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  overflow: hidden;
+}
+
+.home-page img {
+  max-width: 100%;
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(
+    135deg,
+    #fff 0%,
+    #f8fcff 48%,
+    #eaf7ff 100%
+  );
+  overflow: hidden;
+}
+
+.hero-container {
+  width: 100%;
+  max-width: 1600px;
+  min-height: calc(100vh - 80px);
+  margin: 0 auto;
+  padding: 45px 55px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  min-width: 0;
+  padding-left: 15px;
+}
+
+.hero-small-title {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #087ed6;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.hero-content h1 {
+  max-width: 760px;
+  margin: 0;
+  color: #123b5d;
+  font-size: clamp(42px, 4.1vw, 64px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #087ed6;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin-top: 27px;
+  color: #5e7891;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.primary-btn,
+.secondary-btn {
+  min-height: 58px;
+  padding: 0 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.primary-btn {
+  min-width: 230px;
+  background: #087ed6;
+  color: #fff;
+  border: 2px solid #087ed6;
+  box-shadow: 0 12px 28px rgba(8, 126, 214, 0.2);
+}
+
+.primary-btn:hover {
+  background: #066bb7;
+  border-color: #066bb7;
+  transform: translateY(-3px);
+  box-shadow: 0 17px 32px rgba(8, 126, 214, 0.26);
+}
+
+.secondary-btn {
+  min-width: 180px;
+  background: #fff;
+  color: #087ed6;
+  border: 2px solid #087ed6;
+}
+
+.secondary-btn:hover {
+  background: #eef8ff;
+  transform: translateY(-3px);
+}
+
+.button-icon {
+  font-size: 19px;
+  line-height: 1;
+}
+
+/* HERO STATISTICS */
+
+.hero-info {
+  max-width: 720px;
+  margin-top: 45px;
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #d8e6ef;
+}
+
+.info-item {
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item strong {
+  color: #087ed6;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.info-item span {
+  margin-top: 8px;
+  color: #66819a;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.info-divider {
+  width: 1px;
+  height: 45px;
+  margin: 0 24px;
+  flex-shrink: 0;
+  background: #ccdee9;
+}
+
+/* =====================================================
+   HERO IMAGE CIRCLE
+   Keeps the doctor image centered inside the circle.
+===================================================== */
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-circle-bg {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: min(100%, 630px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #dff3ff, #c7eaff);
+  opacity: 0.95;
+}
+
+.hero-image-circle {
+  position: relative;
+  z-index: 3;
+  width: min(100%, 590px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 10px solid #d7efff;
+  border-radius: 50%;
+  background: #eaf7ff;
+  box-shadow: 0 25px 65px rgba(25, 100, 145, 0.16);
+}
+
+.hero-image-circle img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  object-position: center center;
+  transform: none;
+  transition: transform 0.5s ease;
+}
+
+.hero-image-circle:hover img {
+  transform: scale(1.03);
+}
+
+/* DECORATIVE DOTS */
+
+.decorative-dot {
+  position: absolute;
+  z-index: 5;
+  border-radius: 50%;
+  background: #58b8f1;
+  box-shadow: 0 8px 20px rgba(30, 140, 210, 0.18);
+}
+
+.dot-one {
+  width: 25px;
+  height: 25px;
+  top: 12%;
+  right: 7%;
+}
+
+.dot-two {
+  width: 17px;
+  height: 17px;
+  right: 9%;
+  bottom: 15%;
+}
+
+.dot-three {
+  width: 12px;
+  height: 12px;
+  top: 20%;
+  right: 15%;
+}
+
+/* FLOATING DOCTOR CARD */
+
+.doctor-card {
+  position: absolute;
+  z-index: 6;
+  left: 2%;
+  bottom: 12%;
+  max-width: 85%;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e2eef7;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(22, 74, 120, 0.13);
+}
+
+.doctor-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: #e8f6ff;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+/* =====================================================
+   HOME NAVIGATION CARDS
+===================================================== */
+
+.home-navigation {
+  padding: 65px 6%;
+  background: #fff;
+}
+
+.home-navigation-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.home-navigation-card {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e1edf6;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(24, 67, 108, 0.06);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.home-navigation-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(22, 88, 140, 0.12);
+}
+
+/* =====================================================
+   SHARED SECTION STYLES
+===================================================== */
+
+.home-container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+.home-section-label,
+.home-section-heading > span,
+.home-final-cta-inner > div > span {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #1686c9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.home-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.home-section-heading h2,
+.home-about-content h2 {
+  margin: 0 0 20px;
+  color: #123b60;
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: 1.25;
+}
+
+.home-section-heading h2 strong,
+.home-about-content h2 strong {
+  color: #1686c9;
+}
+
+.home-section-heading p,
+.home-about-content > p {
+  color: #62768a;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   HOSPITAL FACILITIES
+===================================================== */
+
+.home-facilities-section {
+  width: 100%;
+  padding: 90px 6%;
+  background: #f4f9ff;
+  overflow: hidden;
+}
+
+.home-facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.home-facility-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e2edf7;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(24, 67, 108, 0.07);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.home-facility-card:hover {
+  transform: translateY(-9px);
+  border-color: #b8def8;
+  box-shadow: 0 18px 40px rgba(20, 92, 150, 0.15);
+}
+
+.home-facility-image {
+  position: relative;
+  width: 100%;
+  height: 235px;
+  overflow: hidden;
+  background: #e4f0fa;
+}
+
+.home-facility-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.home-facility-card:hover .home-facility-image img {
+  transform: scale(1.06);
+}
+
+.home-facility-icon {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  background: #fff;
+  border: 3px solid #e1f2ff;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(13, 60, 100, 0.12);
+  font-size: 26px;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.home-facility-card:hover .home-facility-icon {
+  background: #e9f6ff;
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.home-facility-info {
+  position: relative;
+  padding: 27px 25px 30px;
+}
+
+.home-facility-number {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #0b87d1;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.home-facility-info h3 {
+  margin: 0 0 15px;
+  color: #153757;
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+.home-facility-info p {
+  margin: 0 0 23px;
+  color: #64758a;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.home-facility-info a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #0879c9;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.home-facility-info a:hover {
+  color: #064f91;
+  gap: 13px;
+}
+
+.home-facility-info a:focus-visible {
+  outline: 2px solid #0879c9;
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+/* =====================================================
+   ABOUT AYUV SECTION
+===================================================== */
+
+.home-about-section,
+.home-neuro-section,
+.home-patient-guide {
+  padding: 85px 0;
+}
+
+.home-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 65px;
+}
+
+.home-about-image {
+  position: relative;
+  min-width: 0;
+  padding: 0 20px 25px 0;
+}
+
+.home-about-image > img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: 430px;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.home-about-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  max-width: calc(100% - 12px);
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 12px;
+  align-items: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(22, 74, 120, 0.15);
+}
+
+.home-about-badge > span {
+  grid-row: span 2;
+  font-size: 27px;
+}
+
+.home-about-badge strong {
+  color: #123b60;
+  font-size: 14px;
+}
+
+.home-about-badge small {
+  color: #647b8d;
+  font-size: 12px;
+}
+
+.home-about-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+  color: #294c68;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.home-about-points > div {
+  line-height: 1.6;
+}
+
+.home-more-btn,
+.home-cta-primary,
+.home-cta-secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.home-more-btn,
+.home-cta-primary {
+  color: #fff;
+  background: #087fbe;
+}
+
+.home-more-btn:hover {
+  background: #075f91;
+  transform: translateY(-3px);
+}
+
+/* =====================================================
+   NEUROLOGY CARDS
+===================================================== */
+
+.home-neuro-section {
+  background: #f2f9ff;
+}
+
+.home-neuro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.home-neuro-card {
+  padding: 28px 23px;
+  background: #fff;
+  border: 1px solid #e2eef8;
+  border-radius: 16px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.home-neuro-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(22, 88, 140, 0.12);
+}
+
+.home-neuro-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #e7f5ff;
+  font-size: 27px;
+}
+
+.home-neuro-card h3,
+.home-guide-card h3 {
+  color: #123b60;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.home-neuro-card p,
+.home-guide-card p {
+  color: #687d90;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.home-neuro-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #087fbe;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-neuro-note {
+  margin-top: 25px;
+  color: #718395;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* =====================================================
+   PATIENT GUIDE
+===================================================== */
+
+.home-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.home-guide-card {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e1edf6;
+  border-radius: 15px;
+}
+
+.home-guide-number {
+  display: inline-block;
+  padding: 10px 14px;
+  color: #1287c8;
+  background: #e8f5ff;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+/* =====================================================
+   FINAL APPOINTMENT SECTION
+===================================================== */
+
+.home-final-cta {
+  padding: 65px 0;
+  background: linear-gradient(120deg, #075b91, #128bc5);
+}
+
+.home-final-cta-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+}
+
+.home-final-cta-inner > div:first-child {
+  max-width: 690px;
+}
+
+.home-final-cta-inner > div > span {
+  color: #bce7ff;
+}
+
+.home-final-cta h2 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.3;
+}
+
+.home-final-cta p {
+  color: #e0f3ff;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.home-final-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.home-cta-primary {
+  color: #075b91;
+  background: #fff;
+  white-space: nowrap;
+}
+
+.home-cta-primary:hover {
+  background: #e7f5ff;
+  transform: translateY(-3px);
+}
+
+.home-cta-secondary {
+  color: #fff;
+  border: 1px solid #c6e8ff;
+  white-space: nowrap;
+}
+
+.home-cta-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-3px);
+}
+
+/* =====================================================
+   LAPTOP RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 1100px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    padding: 40px 25px;
+    gap: 15px;
+  }
+
+  .hero-content {
+    padding-left: 0;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(38px, 4.4vw, 48px);
+  }
+
+  .hero-small-title {
+    font-size: 13px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-visual {
+    min-height: 520px;
+  }
+
+  .hero-circle-bg {
+    width: min(100%, 500px);
+  }
+
+  .hero-image-circle {
+    width: min(100%, 470px);
+    border-width: 8px;
+  }
+
+  .info-item {
+    min-width: 95px;
+  }
+
+  .info-divider {
+    margin: 0 14px;
+  }
+
+  .home-facilities-grid {
+    gap: 22px;
+  }
+
+  .home-neuro-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-about-grid {
+    gap: 35px;
+  }
+}
+
+/* =====================================================
+   TABLET RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-container {
+    min-height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 55px 25px 50px;
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: clamp(40px, 6vw, 50px);
+  }
+
+  .hero-description {
+    max-width: 650px;
+    margin: 22px auto 0;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-info {
+    justify-content: center;
+    margin: 35px auto 0;
+    text-align: left;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    margin: 10px auto 0;
+    padding: 25px 0;
+  }
+
+  .hero-circle-bg {
+    width: min(78vw, 500px);
+  }
+
+  .hero-image-circle {
+    width: min(72vw, 460px);
+    max-width: 100%;
+    border-width: 8px;
+  }
+
+  .home-navigation-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-facilities-section {
+    padding: 75px 5%;
+  }
+
+  .home-facilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .home-facility-image {
+    height: 220px;
+  }
+
+  .home-about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .home-about-image {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 0 0 25px;
+  }
+
+  .home-about-image > img {
+    max-width: 460px;
+    height: 380px;
+  }
+
+  .home-final-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =====================================================
+   MOBILE SECTION LAYOUT
+===================================================== */
+
+@media (max-width: 650px) {
+  .home-facilities-section {
+    padding: 55px 18px;
+  }
+
+  .home-section-heading {
+    margin-bottom: 32px;
+  }
+
+  .home-section-heading > span {
+    font-size: 11px;
+    letter-spacing: 1.7px;
+  }
+
+  .home-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .home-section-heading p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .home-facilities-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .home-facility-image {
+    height: 235px;
+  }
+
+  .home-facility-info {
+    padding: 24px 22px 27px;
+  }
+
+  .home-facility-info h3 {
+    font-size: 20px;
+  }
+
+  .home-about-section,
+  .home-neuro-section,
+  .home-patient-guide {
+    padding: 55px 0;
+  }
+
+  .home-about-grid,
+  .home-guide-grid,
+  .home-neuro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .home-about-image > img {
+    height: 310px;
+  }
+
+  .home-about-points {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .home-neuro-card,
+  .home-guide-card {
+    padding: 24px;
+  }
+
+  .home-final-cta {
+    padding: 45px 0;
+  }
+
+  .home-final-cta-buttons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .home-cta-primary,
+  .home-cta-secondary {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* =====================================================
+   MOBILE HERO
+===================================================== */
+
+@media (max-width: 600px) {
+  .hero-container {
+    padding: 42px 18px 30px;
+    gap: 10px;
+  }
+
+  .hero-small-title {
+    font-size: 10px;
+    line-height: 1.6;
+    letter-spacing: 1.2px;
+    margin-bottom: 15px;
+  }
+
+  .hero-content h1 {
+    max-width: 100%;
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -0.7px;
+    overflow-wrap: break-word;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    height: auto;
+    padding: 14px 12px;
+    font-size: 14px;
+  }
+
+  .hero-info {
+    width: 100%;
+    margin: 28px auto 0;
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px 22px;
+  }
+
+  .info-item {
+    min-width: 75px;
+    flex: 1 1 25%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .info-item strong {
+    font-size: 24px;
+  }
+
+  .info-item span {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  .info-divider {
+    display: none;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    margin: 12px auto 0;
+    padding: 20px 0;
+  }
+
+  .hero-circle-bg {
+    width: min(88vw, 350px);
+    max-width: 100%;
+  }
+
+  .hero-image-circle {
+    width: min(80vw, 320px);
+    max-width: 100%;
+    border-width: 6px;
+  }
+
+  .hero-image-circle img {
+    object-position: center top;
+    transform: none;
+  }
+
+  .hero-image-circle:hover img {
+    transform: scale(1.02);
+  }
+
+  .doctor-card {
+    left: 1%;
+    bottom: 8%;
+    max-width: 85%;
+    padding: 10px 12px;
+  }
+
+  .doctor-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .dot-one {
+    width: 15px;
+    height: 15px;
+    top: 8%;
+    right: 7%;
+  }
+
+  .dot-two {
+    width: 11px;
+    height: 11px;
+    right: 6%;
+    bottom: 10%;
+  }
+
+  .dot-three {
+    width: 8px;
+    height: 8px;
+    top: 15%;
+    right: 14%;
+  }
+
+  .home-navigation {
+    padding: 40px 16px;
+  }
+
+  .home-navigation-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .home-navigation-card {
+    padding: 24px 20px;
+  }
+
+  .home-about-section,
+  .home-neuro-section,
+  .home-patient-guide {
+    padding: 48px 0;
+  }
+
+  .home-about-image {
+    width: 100%;
+    padding-bottom: 20px;
+  }
+
+  .home-about-image > img {
+    width: 100%;
+    max-width: 100%;
+    height: 300px;
+    margin: 0;
+  }
+
+  .home-about-badge {
+    padding: 12px 14px;
+  }
+
+  .home-neuro-card,
+  .home-guide-card {
+    padding: 23px 20px;
+  }
+
+  .home-section-heading h2,
+  .home-about-content h2 {
+    font-size: clamp(25px, 7vw, 31px);
+  }
+
+  .home-final-cta {
+    padding: 42px 0;
+  }
+
+  .home-final-cta-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .home-final-cta-buttons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .home-cta-primary,
+  .home-cta-secondary {
+    width: 100%;
+    min-height: 48px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media (max-width: 360px) {
+  .hero-container {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .hero-content h1 {
+    font-size: 29px;
+  }
+
+  .hero-small-title {
+    letter-spacing: 0.8px;
+  }
+
+  .hero-info {
+    gap: 16px 10px;
+  }
+
+  .hero-image-circle {
+    width: 76vw;
+  }
+
+  .home-about-badge {
+    padding: 10px;
+  }
+}
+
+/* =====================================================
+   ACCESSIBILITY - REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page *,
+  .home-page *::before,
+  .home-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .home-facility-card:hover,
+  .home-neuro-card:hover {
+    transform: none;
+  }
+}
+
+/* =====================================================
+   PROFESSIONAL FOUR HOME NAVIGATION CARDS
+===================================================== */
+
+.home-navigation {
+  width: 100%;
+  padding: 75px 5%;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f3f9ff 100%
+  );
+}
+
+.home-navigation-container {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* CARD */
+
+.home-navigation-card {
+  position: relative;
+  min-width: 0;
+  min-height: 285px;
+
+  padding: 30px 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  overflow: hidden;
+
+  background: #ffffff;
+  border: 1px solid #e1edf7;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 28px rgba(20, 70, 110, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* TOP BLUE LINE */
+
+.home-navigation-card::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #087ed6,
+    #55c2ef
+  );
+
+  transform: scaleX(0.3);
+  transform-origin: left;
+
+  transition: transform 0.35s ease;
+}
+
+/* BACKGROUND DECORATION */
+
+.home-navigation-card::after {
+  content: "";
+
+  position: absolute;
+  top: -45px;
+  right: -45px;
+
+  width: 120px;
+  height: 120px;
+
+  border-radius: 50%;
+  background: #edf7ff;
+
+  transition: transform 0.4s ease;
+}
+
+/* NUMBER */
+
+.home-card-number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+
+  color: #a8c8df;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ICON */
+
+.home-card-icon {
+  position: relative;
+  z-index: 2;
+
+  width: 58px;
+  height: 58px;
+
+  margin-bottom: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eaf6ff;
+  border: 1px solid #d7ecfb;
+  border-radius: 16px;
+
+  font-size: 27px;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+/* TITLE */
+
+.home-navigation-card h3 {
+  position: relative;
+  z-index: 2;
+
+  margin: 0 0 12px;
+
+  color: #123b5d;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+/* DESCRIPTION */
+
+.home-navigation-card p {
+  position: relative;
+  z-index: 2;
+
+  margin: 0 0 24px;
+
+  color: #647b8e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* LINK */
+
+.home-navigation-card a {
+  position: relative;
+  z-index: 2;
+
+  margin-top: auto;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #087ed6;
+  font-size: 14px;
+  font-weight: 750;
+
+  text-decoration: none;
+
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
+}
+
+.home-navigation-card a span {
+  font-size: 19px;
+}
+
+/* HOVER EFFECT */
+
+.home-navigation-card:hover {
+  transform: translateY(-9px);
+
+  border-color: #afd9f5;
+
+  box-shadow: 0 18px 40px rgba(22, 88, 140, 0.14);
+}
+
+.home-navigation-card:hover::before {
+  transform: scaleX(1);
+}
+
+.home-navigation-card:hover::after {
+  transform: scale(1.3);
+}
+
+.home-navigation-card:hover .home-card-icon {
+  background: #d9efff;
+  transform: translateY(-4px);
+}
+
+.home-navigation-card a:hover {
+  gap: 15px;
+  color: #075b91;
+}
+
+/* =====================================================
+   TABLET VIEW
+===================================================== */
+
+@media (max-width: 1050px) {
+
+  .home-navigation-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .home-navigation-card {
+    min-height: 260px;
+  }
+
+}
+
+/* =====================================================
+   MOBILE VIEW
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .home-navigation {
+    padding: 45px 18px;
+  }
+
+  .home-navigation-container {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .home-navigation-card {
+    min-height: 0;
+    padding: 25px 22px;
+    border-radius: 15px;
+  }
+
+  .home-card-icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    font-size: 24px;
+  }
+
+  .home-navigation-card h3 {
+    font-size: 18px;
+  }
+
+  .home-navigation-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .home-navigation-card:hover {
+    transform: translateY(-3px);
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+  .home-navigation {
+    padding: 38px 14px;
+  }
+
+  .home-navigation-card {
+    padding: 22px 18px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-navigation-card,
+  .home-navigation-card::before,
+  .home-navigation-card::after,
+  .home-card-icon,
+  .home-navigation-card a {
+    transition: none !important;
+  }
+
+}
